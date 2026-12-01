@@ -203,7 +203,7 @@ body #sheld, body #chat { padding-left: 0 !important; padding-right: 0 !importan
   top: 0;
   left: 0;
   right: 0;
-  height: 66px;
+  height: 82px;
   z-index: 0;
   pointer-events: none;
   border-radius: 15px 15px 0 0;
@@ -218,7 +218,7 @@ body #sheld, body #chat { padding-left: 0 !important; padding-right: 0 !importan
   z-index: 1 !important;
   order: 0 !important;
   width: 100% !important;
-  margin: 34px 0 0 !important;
+  margin: 50px 0 0 !important; /* 按鈕列底在 34px，留 16px（扣掉手繪框外擴 6px，看起來約 10px）不貼頭像 */
   padding: 0 !important;
   display: grid !important;
   grid-template-columns: 1fr repeat(3, auto) !important;
