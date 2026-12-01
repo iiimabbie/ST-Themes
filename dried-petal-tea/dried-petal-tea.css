@@ -271,9 +271,22 @@ body #sheld, body #chat { padding-left: 0 !important; padding-right: 0 !importan
   right: 0 !important;
   bottom: 0 !important;
 }
-/* 手機卡片窄，時間靠右會壓到名字，改回接在名字後面一起置中 */
+/* 手機卡片窄：名字往上提到樓層、秒數、token 那一行置中，時間移到下一行靠右，省一行也不會互壓 */
 @media (max-width: 1000px) {
-  #chat#chat .mes .ch_name .timestamp { position: static !important; }
+  #chat#chat .mes .mesAvatarWrapper :is(.mesIDDisplay, .mes_timer, .tokenCounterDisplay) { line-height: 20px !important; }
+  #chat#chat .mes .ch_name {
+    margin-top: -20px !important;
+    padding: 0 0 6px !important;
+  }
+  #chat#chat .mes .ch_name > .flex-container.flex1 > .alignItemsBaseline {
+    flex-wrap: wrap !important;
+    line-height: 20px !important;
+  }
+  #chat#chat .mes .ch_name .timestamp {
+    position: static !important;
+    width: 100% !important;
+    text-align: right !important;
+  }
 }
 #chat#chat .mes .ch_name .mes_buttons {
   position: absolute !important;
