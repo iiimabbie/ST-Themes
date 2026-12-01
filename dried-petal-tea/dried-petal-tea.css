@@ -289,6 +289,13 @@ body #chat .mes .mes_text { padding-bottom: 0 !important; }
   color: var(--mr-ink) !important;
   border-radius: 6px;
 }
+/* 思考區塊標題：酒館預設是 --grey30 深灰底，在淺色卡片上像一塊黑磚，改成淡墨色（日夜都跟著 --mr-ink） */
+body #chat .mes .mes_reasoning_header {
+  background-color: color-mix(in srgb, var(--mr-ink) 10%, transparent) !important;
+}
+body #chat .mes .mes_reasoning_header:hover {
+  background-color: color-mix(in srgb, var(--mr-ink) 18%, transparent) !important;
+}
 /* 頭像：不要框，圖片直接填滿整個頭像格（#chat#chat 是為了蓋過 Moonlit Echoes 的規則） */
 #chat#chat .mes .avatar {
   border: none !important;
