@@ -190,13 +190,14 @@ body #sheld, body #chat { padding-left: 0 !important; padding-right: 0 !importan
   margin: 10px 16px !important;
   padding: 0 !important;
   border-radius: 15px !important;
-  border: 1px solid rgba(90, 85, 96, 0.1) !important;
-  box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.03) !important;
+  border: 1px solid rgba(255, 255, 255, 0.45) !important;
+  box-shadow: none !important;
   overflow: visible !important;
 }
-/* 卡片底色：使用者粉、AI 藍 */
-#chat#chat .mes[is_user="true"] { background: rgba(238, 221, 217, 0.85) !important; }
-#chat#chat .mes[is_user="false"] { background: rgba(220, 228, 234, 0.80) !important; }
+/* 卡片底色：使用者粉、AI 藍。半透明、不加陰影，透出聊天欄後面已經模糊過的背景，做成平面的毛玻璃
+   （聊天欄本身有 backdrop-filter，卡片再加一層也只會模糊到聊天欄的底色，所以卡片不另外加） */
+#chat#chat .mes[is_user="true"] { background: rgba(238, 221, 217, 0.55) !important; }
+#chat#chat .mes[is_user="false"] { background: rgba(220, 228, 234, 0.50) !important; }
 #chat#chat .mes::before {
   content: "" !important;
   position: absolute;
@@ -1155,14 +1156,13 @@ body #chat .welcomeRecent .recentChat .chatActions button i {
   box-shadow: 0 6px 24px rgba(0, 0, 0, 0.31) !important;
 }
 :where(html[data-dpt-mode="night"]) #chat#chat .mes {
-  border: 1px solid rgba(227, 230, 236, 0.06) !important;
-  box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.25) !important;
+  border: 1px solid rgba(227, 230, 236, 0.10) !important;
 }
 :where(html[data-dpt-mode="night"]) #chat#chat .mes[is_user="true"] {
-  background: rgba(67, 52, 61, 0.90) !important;
+  background: rgba(67, 52, 61, 0.60) !important;
 }
 :where(html[data-dpt-mode="night"]) #chat#chat .mes[is_user="false"] {
-  background: rgba(43, 54, 72, 0.85) !important;
+  background: rgba(43, 54, 72, 0.55) !important;
 }
 :where(html[data-dpt-mode="night"]) .mes_text q,
 :where(html[data-dpt-mode="night"]) .mes_text blockquote {
