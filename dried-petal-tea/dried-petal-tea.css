@@ -185,6 +185,7 @@ body #sheld, body #chat { padding-left: 0 !important; padding-right: 0 !importan
   position: relative !important;
   flex-direction: column !important;
   align-items: stretch !important;
+  align-self: stretch !important; /* 手機版 #chat 是 align-items: start，短訊息的卡片會縮成內容寬 */
   width: auto !important;
   margin: 10px 16px !important;
   padding: 0 !important;
@@ -269,6 +270,10 @@ body #sheld, body #chat { padding-left: 0 !important; padding-right: 0 !importan
   position: absolute !important;
   right: 0 !important;
   bottom: 0 !important;
+}
+/* 手機卡片窄，時間靠右會壓到名字，改回接在名字後面一起置中 */
+@media (max-width: 1000px) {
+  #chat#chat .mes .ch_name .timestamp { position: static !important; }
 }
 #chat#chat .mes .ch_name .mes_buttons {
   position: absolute !important;
