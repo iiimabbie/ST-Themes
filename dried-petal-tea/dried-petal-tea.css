@@ -211,7 +211,7 @@ body #sheld, body #chat { padding-left: 0 !important; padding-right: 0 !importan
 #chat#chat .mes[is_user="true"]::before {
   background: var(--dpt-banner-user, var(--dpt-banner-flowers), linear-gradient(180deg, var(--dpt-banner-tint-user), transparent)) !important;
 }
-/* 頭像在上、置中；樓層、秒數、token 排成一行放在頭像下面 */
+/* 頭像在上、置中；樓層、秒數、token 排成一行，靠卡片右側（和內文右緣對齊） */
 #chat#chat .mes .mesAvatarWrapper {
   position: relative !important;
   z-index: 1 !important;
@@ -220,8 +220,7 @@ body #sheld, body #chat { padding-left: 0 !important; padding-right: 0 !importan
   margin: 34px 0 0 !important;
   padding: 0 !important;
   display: grid !important;
-  grid-template-columns: repeat(3, auto) !important;
-  justify-content: center !important;
+  grid-template-columns: 1fr repeat(3, auto) !important;
   column-gap: 8px !important;
 }
 #chat#chat .mes .mesAvatarWrapper .avatar {
@@ -237,6 +236,9 @@ body #sheld, body #chat { padding-left: 0 !important; padding-right: 0 !importan
   font-size: 11px !important;
   text-align: center !important;
 }
+#chat#chat .mes .mesAvatarWrapper .mesIDDisplay { grid-area: 2 / 2 !important; }
+#chat#chat .mes .mesAvatarWrapper .mes_timer { grid-area: 2 / 3 !important; }
+#chat#chat .mes .mesAvatarWrapper .tokenCounterDisplay { grid-area: 2 / 4 !important; margin-right: 15px !important; }
 #chat#chat .mes .mes_block {
   order: 1 !important;
   width: 100% !important;
@@ -246,7 +248,7 @@ body #sheld, body #chat { padding-left: 0 !important; padding-right: 0 !importan
   border: none !important;
   box-shadow: none !important;
 }
-/* 名字和時間置中，底下一條虛線隔開內文；訊息按鈕固定在卡片右上角 */
+/* 名字在頭像下置中、時間靠右，底下一條虛線隔開內文；訊息按鈕固定在卡片右上角 */
 #chat#chat .mes .ch_name {
   position: static !important;
   justify-content: center !important;
@@ -256,8 +258,17 @@ body #sheld, body #chat { padding-left: 0 !important; padding-right: 0 !importan
 }
 #chat#chat .mes[is_user="true"] .ch_name { border-bottom-color: rgba(184, 142, 138, 0.45) !important; }
 #chat#chat .mes .ch_name > .flex-container.flex1 {
-  flex: none !important;
   justify-content: center !important;
+}
+#chat#chat .mes .ch_name > .flex-container.flex1 > .alignItemsBaseline {
+  position: relative !important;
+  flex: 1 !important;
+  justify-content: center !important;
+}
+#chat#chat .mes .ch_name .timestamp {
+  position: absolute !important;
+  right: 0 !important;
+  bottom: 0 !important;
 }
 #chat#chat .mes .ch_name .mes_buttons {
   position: absolute !important;
