@@ -304,6 +304,8 @@ body #chat .mes[is_user="false"] .swipeRightBlock {
   align-items: center !important;
   gap: 4px !important;
 }
+/* 滑動鈕已經移到底部頁尾列，清掉酒館預設給右側滑動鈕留的 30px（--mes-right-spacing），讓內文、思考區塊與附件左右對稱 */
+#chat#chat .mes { --mes-right-spacing: 0px !important; }
 #chat#chat .mes[is_user="false"] .mes_block { padding-bottom: 40px !important; }
 #chat#chat .mes[is_user="true"] .mes_block { padding-bottom: 15px !important; }
 body #chat .mes .mes_text { padding-bottom: 0 !important; }
