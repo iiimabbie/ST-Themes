@@ -51,4 +51,4 @@
 
 - [Theme Script](https://github.com/iiimabbie/ST-ThemeScript)：让主题可以运行 JavaScript 的扩展
 - [Discord](https://discord.gg/P6kR5dpFVh)：提问与反馈问题
-- [Rainori Notion](https://classy-christmas-5c1.notion.site/Rainori-4188b3769594807babe7d3fd4074d118)：iiimabbie 的其他作品
+- [咖啡与烟｜C&C Notion](https://classy-christmas-5c1.notion.site/C-C-4188b3769594807babe7d3fd4074d118)：iiimabbie 的其他作品
